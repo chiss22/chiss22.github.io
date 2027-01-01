@@ -1016,3 +1016,42 @@ card details summary i {
 		margin: 0 0 14px 0;
 	}
 }
+
+/* Teaching table: fit page width, site font sizes */
+body.page__teaching .table-scroll {
+	max-width: 100%;
+	overflow-x: hidden;
+}
+body.page__teaching table {
+	width: 100%;
+	min-width: 0;
+	table-layout: fixed;
+	font-size: 1rem;
+}
+body.page__teaching th:nth-child(1) { width: 42%; }
+body.page__teaching th:nth-child(2) { width: 38%; }
+body.page__teaching th:nth-child(3) { width: 20%; }
+body.page__teaching th,
+body.page__teaching td {
+	padding: 0.85rem 1rem;
+	overflow-wrap: break-word;
+}
+body.page__teaching td.years { white-space: normal; }
+@media (max-width: 639px) {
+	body.page__teaching table { font-size: 0.92rem; }
+	body.page__teaching th,
+	body.page__teaching td { padding: 0.65rem 0.55rem; }
+	body.page__teaching thead th { font-size: 0.78em; }
+	body.page__teaching .tag {
+		display: table;
+		margin: 0.35em 0 0 0;
+	}
+	body.page__teaching .bottom-band {
+		margin-left: 0;
+		margin-right: 0;
+	}
+	body.page__teaching main nav {
+		margin-left: 0;
+		margin-right: 0;
+	}
+}
