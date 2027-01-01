@@ -652,7 +652,7 @@ footer {
 	max-width: 1200px;
 	margin: var(--body-padding) auto 0 auto;
 	padding: 0 var(--body-padding) 60px var(--body-padding);
-	opacity: 0.6;
+	opacity: 0.85;
 }
 
 /* Shared */
@@ -927,4 +927,41 @@ body.page__teaching .bottom-band {
 }
 body.page__teaching .bottom-band card {
 	background: rgba(255,255,255,0.04);
+}
+
+/* Accessibility: WCAG 2.2 A + AA extras */
+.skip-link {
+	position: absolute;
+	left: -9999px;
+	top: 0;
+	z-index: 100;
+	padding: 12px 20px;
+	background: var(--colour-dark);
+	color: #fff;
+	font-family: var(--font-secondary);
+	border-radius: 0 0 var(--border-radius) 0;
+}
+.skip-link:focus {
+	left: 0;
+}
+a:focus-visible,
+summary:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+	outline: 3px solid var(--colour-pink);
+	outline-offset: 3px;
+}
+main:focus { outline: none; }
+.o-6 { opacity: 0.8; }
+ul.checkmarks li::before,
+card details summary i {
+	color: #8ab6f0;
+}
+@media (prefers-reduced-motion: reduce) {
+	*, *::before, *::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
 }
