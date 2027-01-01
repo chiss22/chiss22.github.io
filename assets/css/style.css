@@ -965,3 +965,54 @@ card details summary i {
 		scroll-behavior: auto !important;
 	}
 }
+
+/* Mobile fixes */
+[id] { scroll-margin-top: 120px; }
+@media (max-width: 639px) {
+	h1 { font-size: clamp(2.2rem, 11vw, 3rem); }
+	h2 { font-size: clamp(1.6rem, 8vw, 2rem); }
+	wrapper header nav ul li a:link,
+	wrapper header nav ul li a:visited {
+		padding: 12px 10px;
+		min-height: 44px;
+		align-items: center;
+	}
+	wrapper main card:not(:has(details)),
+	wrapper main card:has(details) details {
+		padding: 24px 20px;
+	}
+	body.page__cv main nav,
+	body.page__teaching main nav {
+		margin: 20px -6px 0 -6px;
+		padding: 14px 16px;
+	}
+	body.page__cv main nav ul,
+	body.page__teaching main nav ul {
+		gap: 6px 14px;
+		font-size: 0.95em;
+	}
+	body.page__cv main nav ul li a,
+	body.page__teaching main nav ul li a {
+		display: inline-flex;
+		align-items: center;
+		min-height: 44px;
+		padding: 6px 2px;
+	}
+	footer p a {
+		display: inline-flex;
+		align-items: center;
+		min-height: 44px;
+		padding: 6px 4px;
+	}
+	body.page__teaching .bottom-band {
+		margin-left: calc(var(--body-padding) * -0.5);
+		margin-right: calc(var(--body-padding) * -0.5);
+		padding: 20px 16px;
+	}
+	body.page__teaching main > p.text-center a.button {
+		display: flex;
+		justify-content: center;
+		width: 100%;
+		margin: 0 0 14px 0;
+	}
+}
