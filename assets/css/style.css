@@ -915,3 +915,16 @@ body.page__teaching .tag {
 	border-radius: 999px;
 	vertical-align: middle;
 }
+
+/* Teaching bottom band: full-width divider section, header/jump-bar styling */
+body.page__teaching .bottom-band {
+	margin: 60px calc(var(--body-padding) * -1) 0;
+	padding: var(--body-padding);
+	background-color: var(--colour-dark);
+	border-top: 4px solid var(--colour-purple);
+	border-radius: var(--border-radius);
+	box-shadow: 0 -10px 30px rgba(105,110,255,0.25);
+}
+body.page__teaching .bottom-band card {
+	background: rgba(255,255,255,0.04);
+}
