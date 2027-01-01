@@ -778,7 +778,7 @@ a:focus-visible {
 }
 .page__teaching table {
 	width: 100%;
-	min-width: 680px;
+	min-width: 0;
 	border-collapse: collapse;
 	line-height: 1.5;
 }
@@ -876,7 +876,7 @@ body.page__teaching .table-scroll:focus-visible {
 }
 body.page__teaching table {
 	width: 100%;
-	min-width: 620px;
+	min-width: 0;
 	border-collapse: collapse;
 	line-height: 1.5;
 }
@@ -1055,3 +1055,21 @@ body.page__teaching td.years { white-space: normal; }
 		margin-right: 0;
 	}
 }
+
+/* Teaching overflow guard */
+html, body { overflow-x: clip; }
+body.page__teaching main,
+body.page__teaching section,
+body.page__teaching .grid-2,
+body.page__teaching card-wrapper,
+body.page__teaching card,
+body.page__teaching .table-scroll {
+	max-width: 100%;
+	min-width: 0;
+}
+body.page__teaching .grid-2 > *,
+body.page__teaching card-wrapper > * { min-width: 0; }
+body.page__teaching p,
+body.page__teaching li,
+body.page__teaching a { overflow-wrap: anywhere; }
+body.page__teaching img { max-width: 100%; height: auto; }
