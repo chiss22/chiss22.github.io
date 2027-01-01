@@ -761,3 +761,40 @@ footer {
 	  transform: translateY(-4px);
 	  box-shadow: 0 16px 32px #00000080, 0 0 24px #696eff40, inset 6px 0 10px -6px #0000008c;
 }
+
+/* Education page */
+body.page__education nav ul li a[href="education.html"] {
+	background-color: var(--colour-primary);
+}
+.page__education .table-scroll {
+	overflow-x: auto;
+	border: 1px solid rgba(255,255,255,0.25);
+	border-radius: var(--border-radius);
+}
+.page__education .table-scroll:focus-visible,
+a:focus-visible {
+	outline: 3px solid var(--colour-pink);
+	outline-offset: 3px;
+}
+.page__education table {
+	width: 100%;
+	min-width: 680px;
+	border-collapse: collapse;
+	line-height: 1.5;
+}
+.page__education th,
+.page__education td {
+	padding: 0.85rem 1rem;
+	text-align: left;
+	vertical-align: top;
+	border-bottom: 1px solid rgba(255,255,255,0.18);
+}
+.page__education thead th {
+	background: var(--colour-medium);
+	color: #fff;
+	font-family: var(--font-secondary);
+	font-weight: 400;
+}
+.page__education tbody th { font-weight: 600; }
+.page__education tbody tr:last-child th,
+.page__education tbody tr:last-child td { border-bottom: 0; }
